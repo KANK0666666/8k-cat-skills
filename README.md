@@ -30,7 +30,7 @@
 | 平台 | 公开账号 |
 | --- | --- |
 | X | [@LinMI7362](https://x.com/LinMI7362) |
-| 抖音 | 8K黑猫 · 抖音号 74258862383 |
+| 抖音 | [8K黑猫 · 抖音号 74258862383](https://www.douyin.com/user/MS4wLjABAAAAgjrLzWFwds-V6JdD04abIiocwmHGQHkOUdlLQep8dE0-zCW4YPD3hjnhOlfDbqez) |
 | 快手 | 8K黑猫 |
 | GitHub | [KANK0666666](https://github.com/KANK0666666) |
 
